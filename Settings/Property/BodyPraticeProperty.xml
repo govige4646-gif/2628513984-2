@@ -1,0 +1,52 @@
+<Properties><List>	
+
+<!--淬体速度-->
+<Property Name="BodyPratice_QuenchingSpeed">
+	<DisplayName>淬体速度</DisplayName>
+	<Desc>炼体者淬炼身体的速度。</Desc>
+	<DisplayValue>{0:P}</DisplayValue>
+	<PropertyType>Body</PropertyType>
+	<FunctionKind>修炼属性</FunctionKind>
+	<ShowInUI>1</ShowInUI>	
+	<SupportCustom>1</SupportCustom>
+	<BaseValue>10</BaseValue>
+	<MaxValue>10</MaxValue>
+	<MinValue>1</MinValue> 
+	
+	<Skills>
+		<li Name="Medicine" Weight="1" Base="1" Addion="5"/>
+	</Skills>
+</Property>
+<!--额外吐纳效果加成-->
+<Property Name="BodyPractice_Other_TunaAddp">
+	<DisplayName>额外吐纳效果加成</DisplayName>
+	<Desc>炼体者吐纳获得精华的效率加成。</Desc>
+	<PropertyType>Body</PropertyType>
+	<FunctionKind>修炼属性</FunctionKind>
+	<ShowInUI>1</ShowInUI>	
+	<SupportCustom>1</SupportCustom>
+	<BaseValue>10</BaseValue>
+	<MaxValue>20</MaxValue>
+	<MinValue>10</MinValue> 
+	
+	<Skills>
+		<li Name="Manual" Weight="1" Base="1" Addion="2"/>
+	</Skills>
+</Property>
+<!--淬炼史诗进化方向出现概率加成-->
+<!-- <Property Name="BodyPractice_RollAddtion_Cache4">
+	<DisplayName>淬炼史诗进化方向出现概率加成</DisplayName>
+	<Desc>炼体者淬体时，出现史诗进化方向的概率提高比率。</Desc>
+	<DisplayValue>{0:P2}</DisplayValue>
+	<PropertyType>Body</PropertyType>
+	<FunctionKind>修炼属性</FunctionKind>
+	<ShowInUI>1</ShowInUI>	
+	<SupportCustom>0</SupportCustom>
+	<BaseValue>1</BaseValue>
+	<MinValue>1</MinValue> 
+	
+	<Skills>
+		<li Name="Medicine" Weight="1" Base="1" Addion="4"/>
+	</Skills>
+</Property> -->
+</List></Properties>
